@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" Version="4.0" SubTotal="100.00" Total="116.00" TipoDeComprobante="I">
+  <cfdi:Emisor Rfc="EKU9003173C9" Nombre="EMISOR DE PRUEBA"
+  <cfdi:Receptor Rfc="XAXX010101000"/>
+</cfdi:Comprobante>
