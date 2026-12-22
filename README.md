@@ -2,6 +2,7 @@
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Licencia MIT](https://img.shields.io/badge/licencia-MIT-green.svg)](LICENSE)
+[![CI](https://github.com/canaya2002/cfdi-mx/actions/workflows/ci.yml/badge.svg)](https://github.com/canaya2002/cfdi-mx/actions/workflows/ci.yml)
 [![Sin dependencias](https://img.shields.io/badge/dependencias-0-brightgreen.svg)](#instalación)
 
 Librería y CLI en Python para **leer, validar, resumir y exportar CFDI 4.0 y 3.3** (las facturas electrónicas en XML del SAT) **sin dependencias externas**.
